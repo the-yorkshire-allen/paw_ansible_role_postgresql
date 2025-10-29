@@ -1,0 +1,82 @@
+{
+  "description": "Execute the entire Ansible role imperatively",
+  "input_method": "environment",
+  "parameters": {
+    "postgresql_data_dir": {
+      "description": "Parameter from role",
+      "type": "String"
+    },
+    "postgresql_bin_path": {
+      "description": "Parameter from role",
+      "type": "String"
+    },
+    "postgresql_enablerepo": {
+      "description": "RHEL/CentOS only. Set a repository to use for PostgreSQL installation.",
+      "type": "String"
+    },
+    "postgresql_restarted_state": {
+      "description": "`restarted` or `reloaded`",
+      "type": "String"
+    },
+    "postgresql_python_library": {
+      "description": "Parameter from role",
+      "type": "String"
+    },
+    "postgresql_user": {
+      "description": "Parameter from role",
+      "type": "String"
+    },
+    "postgresql_group": {
+      "description": "Parameter from role",
+      "type": "String"
+    },
+    "postgresql_auth_method": {
+      "description": "`md5` or `scram-sha-256` (https://www.postgresql.org/docs/10/auth-methods.html)",
+      "type": "String"
+    },
+    "postgresql_unix_socket_directories": {
+      "description": "Parameter from role",
+      "type": "Array"
+    },
+    "postgresql_service_state": {
+      "description": "Parameter from role",
+      "type": "String"
+    },
+    "postgresql_service_enabled": {
+      "description": "Parameter from role",
+      "type": "Boolean"
+    },
+    "postgresql_global_config_options": {
+      "description": "Global configuration options that will be set in postgresql.conf.",
+      "type": "Array"
+    },
+    "postgresql_hba_entries": {
+      "description": "variable's defaults reflect the defaults that come with a fresh installation.",
+      "type": "Array"
+    },
+    "postgresql_locales": {
+      "description": "Debian only. Used to generate the locales used by PostgreSQL databases.",
+      "type": "Array"
+    },
+    "postgresql_databases": {
+      "description": "Databases to ensure exist.",
+      "type": "Array"
+    },
+    "postgresql_users": {
+      "description": "Users to ensure exist.",
+      "type": "Array"
+    },
+    "postgresql_privs": {
+      "description": "see https://docs.ansible.com/ansible/latest/collections/community/postgresql/postgresql_privs_module.html#ansible-collections-community-postgresql-postgresql-privs-module",
+      "type": "Array"
+    },
+    "postgres_users_no_log": {
+      "description": "Whether to output user data when managing users.",
+      "type": "Boolean"
+    }
+  },
+  "files": [
+    "paw_ansible_role_postgresql.sh",
+    "paw_ansible_role_postgresql.ps1"
+  ]
+}
